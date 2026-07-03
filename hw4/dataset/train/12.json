@@ -1,0 +1,28 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "hao",
+      "points": [
+        [
+          113.69008264462809,
+          26.830578512396674
+        ],
+        [
+          493.85537190082647,
+          459.06198347107437
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "12.jpg",
+  "imageData": null,
+  "imageHeight": 733,
+  "imageWidth": 553
+}
